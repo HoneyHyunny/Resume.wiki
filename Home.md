@@ -14,6 +14,29 @@ Frontend
 * **Bootstrap** For better UI/UX supplement
 
 ## Develop Environment
-
+| Tasks Identifiers           | Task name                              | Parent requirement identifier  | Effort estimate | Duration (in days) | Dependencies on other tasks                                                        |
+|-----------------------------|----------------------------------------|--------------------------------|-----------------|--------------------|------------------------------------------------------------------------------------|
+| Task_MVP_Feature_Graphic_01 | Main User-interface                    | Task_MVP_Feature_Graphic_01    | 4 days          | 7 days             |                                                                                    |
+| Task_MVP_Feature_List_01    | To-do-list implementation              | Task_MVP_Feature_List_01       | 5 days          | 14 days            |                                                                                    |
+| Task_MVP_Feature_Graphic_02 | To-do-list UI                          | Task_MVP_Feature_Graphic_02    | 4 days          | 7 days             |                                                                                    |
+| Task_NonMVP_Feature_01      | Notifications                          | Task_NonMVP_Feature_01         | 10 days         | 14 days            |                                                                                    |
+| Task_NonMVP_Feature_02      | Regular schedule                       |                                | 3 days          | 7 days             | Task_MVP_Feature_List_01                                                           |
+| Task_NonMVP_Feature_03      | Provide Setting function               |                                | 4 days          | 5 days             | Task_MVP_Feature_List_01                                                           |
+| Task_NonMVP_Feature_04      | File I/O                               |                                | 4 days          | 7 days             | Task_MVP_Feature_List_01                                                           |
+| Task_UserStory_01           | CRUD operations                        |                                | 10 days         | 14 days            | Task_MVP_Feature_List_01                                                           |
+| Task_UserStory_02           | window for todo list creation page     |                                | 3 days          | 7 days             | Task_MVP_Feature_Graphic_01                                                        |
+| Task_UserStory_03           | Board UI                               |                                | 5 days          | 7 days             | Task_MVP_Feature_Graphic_01                                                        |
+| Task_UserStory_04           | change Calendar and Table view UI task |                                | 2 days          | 5 days             | Task_MVP_Feature_Graphic_01                                                        |
+| Task_UserStory_05           | Categorization                         |                                | 2 days          | 5 days             | Task_MVP_Feature_List_01                                                           |
+| Task_UserStory_06           | Setting page Creation                  | Task_UserStory_06              | 4 days          | 7 days             |                                                                                    |
+| Task_UserStory_07           | File I/O                               | Task_UserStory_07              | 5 days          | 7 days             |                                                                                    |
+| Task_FunReq_01              | Reliability                            |                                | 5 days          | 10 days            | Task_MVP_Feature_Graphic_01, Task_MVP_Feature_Graphic_02, Task_MVP_Feature_List_01 |
+| Task_FunReq_02              | Program Independancy                   |                                | 1 day           | 1 day              | Task_MVP_Feature_Graphic_01, Task_MVP_Feature_Graphic_02, Task_MVP_Feature_List_01 |
+| Task_FunReq_03              | Program main-function                  |                                | 5 days          | 7 days             | Task_MVP_Feature_List_01                                                           |
+| Task_FunReq_04              | Program UI                             |                                | 5 days          | 7 days             | Task_MVP_Feature_Graphic_01                                                        |
+| Task_FunReq_05              | Program main-function productivity     |                                | 3 days          | 5 days             | Task_MVP_Feature_List_01                                                           |
+| Task_NonFunReq_01           | Usability of program 1                 | Task_NonFunReq_01              | 3 days          | 5 days             | Task_MVP_Feature_Graphic_01, Task_MVP_Feature_Graphic_02                           |
+| Task_NonFunReq_02           | Usability of program 2                 | Task_NonFunReq_02              | 1 day           | 2 days             |                                                                                    |
+| Task_NonFunReq_03           | Usability of program 3                 | Task_NonFunReq_03              | 2 days          | 4 days             | Task_UserStory_06                                                                  |
 
 
