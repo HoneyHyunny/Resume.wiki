@@ -40,8 +40,20 @@ As a first step as a developer, I wanted to develop a simple program using the k
 
 * NFR_PageSetup It would be looking nice, clean web page. 
 
+**Tasks_Table
 
-
+| Tasks Identifiers  | Task name             | Effort estimate | Duration (in days) | Dependencies on other tasks |
+|--------------------|-----------------------|-----------------|--------------------|-----------------------------|
+| MVP_WebPage        | FrontEnd_Design       | 3 days          | 6 days             |                             |
+| MVP_LoginService   | LoginService_Auth     | 2 days          | 4 days             |                             |
+| MVP_CRUD_DB        | Board_CRUD            | 3 days          | 6 days             |                             |
+| NM_ContactService  | Setup Mailing Service | 2 days          | 2 days             |                             |
+| NM_PBoard          | Public-Use-Board      | 3 days          | 3 days             |                             |
+| FR_CRUD            | Board_modifying       | 3 days          | 3 days             | MVP_CRUD_DB                 |
+| FR_Login           | Manager_Login         | 2 days          | 4 days             | MVP_LoginService            |
+| FR_Graphic         | FrontEnd_Framework    | 2 days          | 4 days             | MVP_Webpage                 |
+| NFR_DesignFinish   | Framework_Finish      | 1 day           | 2 days             | MVP_Webpage                 |
+| NFR_PageSetup      | ConnectingWorks       | 3 days          | 5 days             | MVP_CRUD_DB,LoginService,   |
 
   
 
