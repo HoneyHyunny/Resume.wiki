@@ -18,27 +18,27 @@ As a first step as a developer, I wanted to develop a simple program using the k
 
 ## Requirements
 **MVP Features** 
-* This program required to provide a single web page. 
-* This program could give page master to login service. 
-* This program allows the manager to do CRUD functions for the maintenance of this web page.
+* MVP_WebPage: This program required to provide a single web page. 
+* MVP_LoginService: This program could give page master to login service. 
+* MVP_CRUD_DB: This program allows the manager to do CRUD functions for the maintenance of this web page.
 
 **Non-MVP Features**
-* Contact Service: This program might be able to send an e-mail to the administrator without login.
-* Public Board: Public boards and writing functions can be provided for those who want to write on bulletin boards.
+* NM_ContactService Contact Service: This program might be able to send an e-mail to the administrator without login.
+* NM_PBoard Public Board: Public boards and writing functions can be provided for those who want to write on bulletin boards.
 
 **Functional Requirements**
 
-* As I am a manager, I would like to access manage mode to modify the web page. 
+* FR_CRUD As I am a manager, I would like to access manage mode to modify the web page. 
 
-* As I am a manager, I would like to use the login page to enter manage mode.
+* FR_Login As I am a manager, I would like to use the login page to enter manage mode.
 
-* As I am a user, I would like to see a web resume page on the internet. 
+* FR_Graphic As I am a user, I would like to see a web resume page on the internet. 
 
 **Non-Functional Requirements**
 
-* It should support cross-platform.
+* NFR_DesignFinish It should support cross-platform.
 
-* It would be looking nice, clean web page. 
+* NFR_PageSetup It would be looking nice, clean web page. 
 
 
 
