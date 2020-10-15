@@ -40,7 +40,7 @@ As a first step as a developer, I wanted to develop a simple program using the k
 
 * NFR_PageSetup It would be looking nice, clean web page. 
 
-**Tasks_Table
+## Tasks_Table
 
 | Tasks Identifiers  | Task name             | Effort estimate | Duration (in days) | Dependencies on other tasks |
 |--------------------|-----------------------|-----------------|--------------------|-----------------------------|
