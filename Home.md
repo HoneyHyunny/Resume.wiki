@@ -55,6 +55,6 @@ As a first step as a developer, I wanted to develop a simple program using the k
 | NFR_DesignFinish   | Framework_Finish      | 1 day           | 2 days             | MVP_Webpage                 |
 | NFR_PageSetup      | ConnectingWorks       | 3 days          | 5 days             | MVP_CRUD_DB,LoginService,   |
 
-  
+https://drive.google.com/file/d/1M5TKT1_dqZSm339OXd7GqumtTIeRLLwZ/view?usp=sharing
 
 
