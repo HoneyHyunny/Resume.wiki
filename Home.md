@@ -56,7 +56,9 @@ As a first step as a developer, I wanted to develop a simple program using the k
 | NFR_PageSetup      | ConnectingWorks       | 3 days          | 5 days             | MVP_CRUD_DB,LoginService,   |
 
 
-## Gantt Chart Link
+## Gantt Chart 
+![](https://github.com/HoneyHyunny/Resume/blob/main/Screen%20Shot%202020-10-16%20at%202.20.55%20AM.png)
+
 [[https://drive.google.com/file/d/1M5TKT1_dqZSm339OXd7GqumtTIeRLLwZ/view?usp=sharing]]
 
 
