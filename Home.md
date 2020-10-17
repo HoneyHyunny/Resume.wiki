@@ -15,6 +15,23 @@ As a first step as a developer, I wanted to develop a simple program using the k
 
 ## Develop Environment
 
+For the efficient development of this program, I will use the following program.
+
+Programming language and language version 
+* FrontEnd Angular 9.1.12
+* BackEnd Node 10.16.0
+
+Integrated Development Environment Visual Studio Code, Version: 1.45.1
+
+Test tools to use (for unit, integration, and system testing): Karma
+
+Operating system MacOS Catalina Version 10.15.3 used for development and deployment
+
+Deployment Strategies - How to Prepare and Distribute the Final Products. Github with Travis CI
+
+User interface library : BootStrap
+
+Database : MongoDB shell version v4.2.7
 
 ## Requirements
 **MVP Features** 
